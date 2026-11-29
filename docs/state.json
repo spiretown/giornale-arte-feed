@@ -11,36 +11,6 @@
   "published": "2026-11-25T00:00:00+00:00",
   "first_seen": "2026-11-25T19:22:50.416281+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/La-Biennale-dei-mille-sguardi-cosa-resta-di-unedizione-complessa-e-avvincente": {
-  "title": "La Biennale dei mille sguardi: cosa resta di un’edizione complessa e avvincente",
-  "desc": "La Biennale dei mille sguardi: cosa resta di un’edizione complessa e avvincente",
-  "published": "2026-11-25T00:00:00+00:00",
-  "first_seen": "2026-11-25T19:22:49.416281+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Dal-laboratorio-visivo-di-Federico-Zeri-ai-fasti-imperiali-di-Sevres": {
-  "title": "Dal laboratorio visivo di Federico Zeri ai fasti imperiali di Sèvres",
-  "desc": "Dal laboratorio visivo di Federico Zeri ai fasti imperiali di Sèvres",
-  "published": "2026-11-25T00:00:00+00:00",
-  "first_seen": "2026-11-25T19:22:48.416281+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Due-rocche-del-Montefeltro-tornano-a-vivere-riaperto-il-Castello-della-Porta-attesa-per-la-Rocca-degli-Ubaldini": {
-  "title": "Due rocche del Montefeltro tornano a vivere: riaperto il Castello della Porta, attesa per la Rocca degli Ubaldini",
-  "desc": "Due rocche del Montefeltro tornano a vivere: riaperto il Castello della Porta, attesa per la Rocca degli Ubaldini",
-  "published": "2026-11-25T00:00:00+00:00",
-  "first_seen": "2026-11-25T19:22:47.416281+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Perle-da-record": {
-  "title": "Perle da record",
-  "desc": "Perle da record",
-  "published": "2026-11-25T00:00:00+00:00",
-  "first_seen": "2026-11-25T19:22:46.416281+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Non-chiamatela-scuola-la-fotografia-secondo-lOfficina-romagnola": {
-  "title": "Non chiamatela scuola: la fotografia secondo l’Officina romagnola",
-  "desc": "Non chiamatela scuola: la fotografia secondo l’Officina romagnola",
-  "published": "2026-11-25T00:00:00+00:00",
-  "first_seen": "2026-11-25T19:22:45.416281+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Roma-apre-il-Visitor-Center-del-CArMe-e-un-viaggio-immersivo-nel-cuore-antico-della-citta": {
   "title": "Roma, apre il Visitor Center del CArMe: è un viaggio immersivo nel cuore antico della città",
   "desc": "Roma, apre il Visitor Center del CArMe: è un viaggio immersivo nel cuore antico della città",
@@ -478,5 +448,35 @@
   "desc": "Quando penso alla Germania... trent’anni di contraddizioni in mostra al Gropius Bau",
   "published": "2026-11-28T00:00:00+00:00",
   "first_seen": "2026-11-28T17:37:10.998351+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/PwC-per-il-Cenacolo-di-Rubens-a-Brera": {
+  "title": "PwC per il «Cenacolo» di Rubens a Brera",
+  "desc": "PwC per il «Cenacolo» di Rubens a Brera",
+  "published": "2026-11-29T00:00:00+00:00",
+  "first_seen": "2026-11-29T07:38:02.637003+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Quando-il-Rinascimento-riscopri-lantico-Egitto": {
+  "title": "Quando il Rinascimento riscoprì l’antico Egitto",
+  "desc": "Quando il Rinascimento riscoprì l’antico Egitto",
+  "published": "2026-11-29T00:00:00+00:00",
+  "first_seen": "2026-11-29T07:38:01.637003+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Costantino-Nivola-e-le-cave-di-talco-offrono-uno-sguardo-inedito-su-Orani": {
+  "title": "Costantino Nivola e le cave di talco offrono uno sguardo inedito su Orani",
+  "desc": "Costantino Nivola e le cave di talco offrono uno sguardo inedito su Orani",
+  "published": "2026-11-29T00:00:00+00:00",
+  "first_seen": "2026-11-29T07:38:00.637003+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Da-Marco-Polo-alla-Cina-doggi-i-racconti-di-Michael-Yamashita": {
+  "title": "Da Marco Polo alla Cina d’oggi: i racconti di Michael Yamashita",
+  "desc": "Da Marco Polo alla Cina d’oggi: i racconti di Michael Yamashita",
+  "published": "2026-11-29T00:00:00+00:00",
+  "first_seen": "2026-11-29T07:37:59.637003+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Alla-scoperta-di-Praga-cubista-modernista-e-brutalista": {
+  "title": "Alla scoperta di Praga: cubista, modernista e brutalista",
+  "desc": "Alla scoperta di Praga: cubista, modernista e brutalista",
+  "published": "2026-11-29T00:00:00+00:00",
+  "first_seen": "2026-11-29T07:37:58.637003+00:00"
  }
 }
