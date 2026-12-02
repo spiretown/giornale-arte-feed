@@ -29,18 +29,6 @@
   "published": "2026-11-29T00:00:00+00:00",
   "first_seen": "2026-11-29T07:37:58.637003+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/MaiThu-Perret-e-Una-Szeemann-esplorano-i-depositi-del-MASI": {
-  "title": "Mai-Thu Perret e Una Szeemann esplorano i depositi del MASI",
-  "desc": "Mai-Thu Perret e Una Szeemann esplorano i depositi del MASI",
-  "published": "2026-11-29T00:00:00+00:00",
-  "first_seen": "2026-11-29T17:56:23.275875+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Al-Gropius-Bau-la-ricerca-filmica-di-Rosa-Barba": {
-  "title": "Al Gropius Bau la ricerca filmica di Rosa Barba",
-  "desc": "Al Gropius Bau la ricerca filmica di Rosa Barba",
-  "published": "2026-11-29T00:00:00+00:00",
-  "first_seen": "2026-11-29T17:56:22.275875+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Da-Los-Angeles-a-Miami-Beach-UBS-porta-in-fiera-LA-in-MIA-con-unopera-monumentale-di-Alex-Israel": {
   "title": "Da Los Angeles a Miami Beach: UBS porta in fiera «LA in MIA», con un’opera monumentale di Alex Israel",
   "desc": "Da Los Angeles a Miami Beach: UBS porta in fiera «LA in MIA», con un’opera monumentale di Alex Israel",
@@ -478,5 +466,17 @@
   "desc": "Gli Art Days di Napoli entrano in bottega",
   "published": "2026-11-30T00:00:00+00:00",
   "first_seen": "2026-12-02T09:29:25.078627+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Torino-riaffiora-dal-passato-una-galleria-del-Seicento-sotto-Palazzo-Accorsi": {
+  "title": "Torino, riaffiora dal passato una galleria del Seicento sotto Palazzo Accorsi",
+  "desc": "Torino, riaffiora dal passato una galleria del Seicento sotto Palazzo Accorsi",
+  "published": "2026-12-02T00:00:00+00:00",
+  "first_seen": "2026-12-02T09:42:30.641369+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Da-Van-Gogh-a-Basquiat-vincitori-e-vinti-alle-aste-di-novembre-di-Sothebys-e-Christies": {
+  "title": "Da Van Gogh a Basquiat, vincitori e vinti alle aste di novembre di Sotheby’s e Christie’s",
+  "desc": "Da Van Gogh a Basquiat, vincitori e vinti alle aste di novembre di Sotheby’s e Christie’s",
+  "published": "2026-12-02T00:00:00+00:00",
+  "first_seen": "2026-12-02T09:42:25.641369+00:00"
  }
 }
