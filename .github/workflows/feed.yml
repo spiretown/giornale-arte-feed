@@ -19,6 +19,8 @@ jobs:
       - run: pip install requests beautifulsoup4
       - run: python build_feed.py
       - name: Salva il feed aggiornato
+        # salva anche se un sito ha dato errore, così gli altri feed restano aggiornati
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
