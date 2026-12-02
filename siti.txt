@@ -1,0 +1,16 @@
+# Siti da cui generare un feed RSS, oltre al Giornale dell'Arte.
+# Il Giornale dell'Arte NON va scritto qui: è gestito a parte e il suo feed
+# resta https://spiretown.github.io/giornale-arte-feed/feed.xml
+#
+# PER AGGIUNGERE UN SITO: scrivi una riga con l'indirizzo della pagina che
+# elenca gli ultimi articoli, per esempio:
+#   https://www.sito.it/ultime-notizie
+# Più pagine dello stesso sito vanno su più righe e finiscono nello stesso feed.
+#
+# Se lo script non riconosce gli articoli (lo dice il riepilogo in Actions),
+# aggiungi dopo l'indirizzo un | e il pezzo fisso con cui iniziano gli
+# indirizzi degli articoli, per esempio:
+#   https://www.sito.it/ultime | /articolo/
+#
+# PER TOGLIERE UN SITO: cancella la sua riga (o mettici # davanti).
+# Le righe che iniziano con # sono ignorate.
