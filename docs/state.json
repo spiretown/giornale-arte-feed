@@ -161,36 +161,6 @@
   "published": "2026-12-02T00:00:00+00:00",
   "first_seen": "2026-12-03T02:31:58.947480+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/In-vendita-le-cartoline-depoca-sul-cui-retro-Luigi-Pirandello-scrisse-a-mano-nove-poesie-inedite": {
-  "title": "In vendita le cartoline d’epoca sul cui retro Luigi Pirandello scrisse a mano nove poesie inedite",
-  "desc": "In vendita le cartoline d’epoca sul cui retro Luigi Pirandello scrisse a mano nove poesie inedite",
-  "published": "2026-12-02T00:00:00+00:00",
-  "first_seen": "2026-12-03T02:31:47.947480+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Il-dio-che-guariva-scende-in-sala-un-Asclepio-romano-apre-la-Classic-Week-di-Christies": {
-  "title": "Il dio che guariva scende in sala: un Asclepio romano apre la Classic Week di Christie's",
-  "desc": "Il dio che guariva scende in sala: un Asclepio romano apre la Classic Week di Christie's",
-  "published": "2026-12-02T00:00:00+00:00",
-  "first_seen": "2026-12-03T02:31:46.947480+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Lantica-Altino-svela-il-suo-cuore-monumentale-romano-una-visita-guidata-tra-le-ultime-scoperte-del-foro": {
-  "title": "L’antica Altino svela il suo cuore monumentale romano: una visita guidata tra le ultime scoperte del foro",
-  "desc": "L’antica Altino svela il suo cuore monumentale romano: una visita guidata tra le ultime scoperte del foro",
-  "published": "2026-12-02T00:00:00+00:00",
-  "first_seen": "2026-12-03T02:31:43.947480+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Nasce-lassociazione-Amici-dellAmbrosiana-accessi-illimitati-sconti-e-vantaggi-esclusivi": {
-  "title": "Nasce l’associazione Amici dell’Ambrosiana: accessi illimitati, sconti e vantaggi esclusivi",
-  "desc": "Nasce l’associazione Amici dell’Ambrosiana: accessi illimitati, sconti e vantaggi esclusivi",
-  "published": "2026-12-02T00:00:00+00:00",
-  "first_seen": "2026-12-03T02:31:40.947480+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Il-Castello-di-Rivoli-vince-il-Concorso-ArtBonus-con-i-propri-programmi-di-attivita-per-famiglie-e-comunita": {
-  "title": "Il Castello di Rivoli vince il Concorso ArtBonus 2026 con i propri programmi di attività per famiglie e comunità",
-  "desc": "Il Castello di Rivoli vince il Concorso ArtBonus 2026 con i propri programmi di attività per famiglie e comunità",
-  "published": "2026-12-02T00:00:00+00:00",
-  "first_seen": "2026-12-03T02:31:39.947480+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Come-si-comunica-larte-oggi-Parola-agli-esperti-Andrea-Goffo": {
   "title": "Come si comunica l'arte oggi? Parola agli esperti: Andrea Goffo",
   "desc": "Come si comunica l'arte oggi? Parola agli esperti: Andrea Goffo",
@@ -478,5 +448,35 @@
   "desc": "A Bruxelles dentro Kanal, il grande polo della creatività contemporanea",
   "published": "2026-12-04T00:00:00+00:00",
   "first_seen": "2026-12-04T14:57:48.823607+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-caso-del-francobollo-per-Alberto-Giacometti-che-non-si-puo-pubblicare-fuori-dalla-Svizzera": {
+  "title": "Il caso del francobollo per Alberto Giacometti, che non si può pubblicare fuori dalla Svizzera",
+  "desc": "Il caso del francobollo per Alberto Giacometti, che non si può pubblicare fuori dalla Svizzera",
+  "published": "2026-12-04T00:00:00+00:00",
+  "first_seen": "2026-12-04T22:33:45.303083+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Monet-incontra-lIntelligenza-Artificiale-Refik-Anadol-tinge-gli-schermi-di-Piccadilly-Circus-con-le-ninfee-del-maestro-impressionista": {
+  "title": "Monet incontra l’Intelligenza Artificiale: Refik Anadol tinge gli schermi di Piccadilly Circus con le ninfee del maestro impressionista",
+  "desc": "Monet incontra l’Intelligenza Artificiale: Refik Anadol tinge gli schermi di Piccadilly Circus con le ninfee del maestro impressionista",
+  "published": "2026-12-04T00:00:00+00:00",
+  "first_seen": "2026-12-04T22:33:44.303083+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-Tesoro-di-Como-ha-trovato-il-suo-scrigno-e-il-Museo-Archeologico-Paolo-Giovio": {
+  "title": "Il Tesoro di Como ha trovato il suo scrigno: è il Museo Archeologico Paolo Giovio",
+  "desc": "Il Tesoro di Como ha trovato il suo scrigno: è il Museo Archeologico Paolo Giovio",
+  "published": "2026-12-04T00:00:00+00:00",
+  "first_seen": "2026-12-04T22:33:43.303083+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Sulla-rotta-inversa-di-Marco-Polo-lOriente-approda-tra-le-Dolomiti": {
+  "title": "Sulla rotta inversa di Marco Polo: l’Oriente approda tra le Dolomiti",
+  "desc": "Sulla rotta inversa di Marco Polo: l’Oriente approda tra le Dolomiti",
+  "published": "2026-12-04T00:00:00+00:00",
+  "first_seen": "2026-12-04T22:33:42.303083+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Sebastiano-Ricci-il-ritorno-di-un-maestro-Belluno-riscopre-il-suo-genio": {
+  "title": "Sebastiano Ricci, il ritorno di un maestro. Belluno riscopre il suo genio",
+  "desc": "Sebastiano Ricci, il ritorno di un maestro. Belluno riscopre il suo genio",
+  "published": "2026-12-04T00:00:00+00:00",
+  "first_seen": "2026-12-04T22:33:41.303083+00:00"
  }
 }
