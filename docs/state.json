@@ -167,18 +167,6 @@
   "published": "2026-12-03T00:00:00+00:00",
   "first_seen": "2026-12-04T04:27:57.901041+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/Art-Geneve-anni-di-egemonia-silenziosa-nel-cuore-del-collezionismo-europeo": {
-  "title": "Art Genève 2027: 15 anni di egemonia silenziosa nel cuore del collezionismo europeo",
-  "desc": "Art Genève 2027: 15 anni di egemonia silenziosa nel cuore del collezionismo europeo",
-  "published": "2026-12-03T00:00:00+00:00",
-  "first_seen": "2026-12-04T04:27:56.901041+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Il-piatto-di-Napoleone-e-la-commode-di-Maggiolini-svettano-da-Wannenes": {
-  "title": "Il piatto di Napoleone e la commode di Maggiolini svettano da Wannenes",
-  "desc": "Il piatto di Napoleone e la commode di Maggiolini svettano da Wannenes",
-  "published": "2026-12-03T00:00:00+00:00",
-  "first_seen": "2026-12-04T04:27:55.901041+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Un-capolavoro-di-Gustave-Caillebotte-entra-nelle-collezioni-del-Musee-dOrsay-grazie-a-Societe-Generale": {
   "title": "Un capolavoro di Gustave Caillebotte entra nelle collezioni del Musée d’Orsay grazie a Société Générale",
   "desc": "Un capolavoro di Gustave Caillebotte entra nelle collezioni del Musée d’Orsay grazie a Société Générale",
@@ -478,5 +466,17 @@
   "desc": "Otello, la tragedia della parola: Luca De Fusco racconta la fragilità dell’uomo e il potere della manipolazione",
   "published": "2026-12-04T00:00:00+00:00",
   "first_seen": "2026-12-06T07:43:06.885028+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Design-italiano-nelle-aste-di-dicembre-brillano-Sottsass-Ponti-e-il-vetro-muranese": {
+  "title": "Design italiano nelle aste di dicembre: brillano Sottsass, Ponti e il vetro muranese",
+  "desc": "Design italiano nelle aste di dicembre: brillano Sottsass, Ponti e il vetro muranese",
+  "published": "2026-12-06T00:00:00+00:00",
+  "first_seen": "2026-12-06T17:57:34.741213+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Arriva-ad-Aosta-il-Cristo-incompiuto-di-Michelangelo-": {
+  "title": "Arriva ad Aosta il Cristo incompiuto di Michelangelo",
+  "desc": "Arriva ad Aosta il Cristo incompiuto di Michelangelo",
+  "published": "2026-12-06T00:00:00+00:00",
+  "first_seen": "2026-12-06T17:57:33.741213+00:00"
  }
 }
