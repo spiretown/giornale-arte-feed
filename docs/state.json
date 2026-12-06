@@ -1,10 +1,4 @@
 {
- "https://www.ilgiornaledellarte.com/Articolo/Larte-degli-Etruschi-e-il-rapporto-con-Roma-in-prima-visione-su-Rai-Storia": {
-  "title": "L’arte degli Etruschi e il rapporto con Roma in prima visione su Rai Storia",
-  "desc": "L’arte degli Etruschi e il rapporto con Roma in prima visione su Rai Storia",
-  "published": "2026-12-02T00:00:00+00:00",
-  "first_seen": "2026-12-02T09:29:48.078627+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Perche-Warren-Buffett-considerava-larte-un-pessimo-investimento-anche-la-Gioconda": {
   "title": "Perché Warren Buffett considerava l’arte un pessimo investimento (anche la Gioconda)",
   "desc": "Perché Warren Buffett considerava l’arte un pessimo investimento (anche la Gioconda)",
@@ -184,30 +178,6 @@
   "desc": "Il piatto di Napoleone e la commode di Maggiolini svettano da Wannenes",
   "published": "2026-12-03T00:00:00+00:00",
   "first_seen": "2026-12-04T04:27:55.901041+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Cinque-anni-di-cantiere-per-restituire-luce-alla-Loggia-di-Raffaello-in-Vaticano": {
-  "title": "Cinque anni di cantiere per restituire luce alla Loggia di Raffaello in Vaticano",
-  "desc": "Cinque anni di cantiere per restituire luce alla Loggia di Raffaello in Vaticano",
-  "published": "2026-12-03T00:00:00+00:00",
-  "first_seen": "2026-12-04T04:27:53.901041+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Atene-riaperto-il-Vecchio-Museo-dellAcropoli": {
-  "title": "Atene, riaperto il Vecchio Museo dell’Acropoli",
-  "desc": "Atene, riaperto il Vecchio Museo dell’Acropoli",
-  "published": "2026-12-03T00:00:00+00:00",
-  "first_seen": "2026-12-04T04:27:52.901041+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Museo-del-Saxofono-un-progetto-IA-per-conoscere-Adolphe-Sax": {
-  "title": "Museo del Saxofono, un progetto IA per conoscere Adolphe Sax",
-  "desc": "Museo del Saxofono, un progetto IA per conoscere Adolphe Sax",
-  "published": "2026-12-03T00:00:00+00:00",
-  "first_seen": "2026-12-04T04:27:49.901041+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Un-fulmine-allorigine-della-Pinacoteca-di-Cagliari": {
-  "title": "Un fulmine all’origine della Pinacoteca di Cagliari",
-  "desc": "Un fulmine all’origine della Pinacoteca di Cagliari",
-  "published": "2026-12-03T00:00:00+00:00",
-  "first_seen": "2026-12-04T04:27:48.901041+00:00"
  },
  "https://www.ilgiornaledellarte.com/Articolo/Un-capolavoro-di-Gustave-Caillebotte-entra-nelle-collezioni-del-Musee-dOrsay-grazie-a-Societe-Generale": {
   "title": "Un capolavoro di Gustave Caillebotte entra nelle collezioni del Musée d’Orsay grazie a Société Générale",
@@ -478,5 +448,35 @@
   "desc": "Quando il gioiello è un’opera d’arte",
   "published": "2026-12-04T00:00:00+00:00",
   "first_seen": "2026-12-06T00:11:38.514408+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Tomie-Ohtake-e-Vik-Muniz-a-San-Paolo-un-dialogo-tra-colore-memoria-e-visioni": {
+  "title": "Tomie Ohtake e Vik Muniz, a San Paolo un dialogo tra colore, memoria e visioni",
+  "desc": "Tomie Ohtake e Vik Muniz, a San Paolo un dialogo tra colore, memoria e visioni",
+  "published": "2026-12-06T00:00:00+00:00",
+  "first_seen": "2026-12-06T07:43:53.885028+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-tribunale-puo-definire-la-culturalita-di-un-bene-il-caso-della-Venere-degli-Stracci": {
+  "title": "Il tribunale può definire la «culturalità» di un bene: il caso della «Venere degli Stracci»",
+  "desc": "Il tribunale può definire la «culturalità» di un bene: il caso della «Venere degli Stracci»",
+  "published": "2026-12-06T00:00:00+00:00",
+  "first_seen": "2026-12-06T07:43:52.885028+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Antonio-Ligabue-e-il-colore-del-caos": {
+  "title": "Antonio Ligabue e il colore del caos",
+  "desc": "Antonio Ligabue e il colore del caos",
+  "published": "2026-12-06T00:00:00+00:00",
+  "first_seen": "2026-12-06T07:43:51.885028+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-mercato-internazionale-del-disegno-antico-tra-mostre-aste-e-nuove-riscoperte": {
+  "title": "Il mercato internazionale del disegno antico tra mostre, aste e nuove riscoperte",
+  "desc": "Il mercato internazionale del disegno antico tra mostre, aste e nuove riscoperte",
+  "published": "2026-12-06T00:00:00+00:00",
+  "first_seen": "2026-12-06T07:43:45.885028+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Otello-la-tragedia-della-parola-Luca-De-Fusco-racconta-la-fragilita-delluomo-e-il-potere-della-manipolazione": {
+  "title": "Otello, la tragedia della parola: Luca De Fusco racconta la fragilità dell’uomo e il potere della manipolazione",
+  "desc": "Otello, la tragedia della parola: Luca De Fusco racconta la fragilità dell’uomo e il potere della manipolazione",
+  "published": "2026-12-04T00:00:00+00:00",
+  "first_seen": "2026-12-06T07:43:06.885028+00:00"
  }
 }
