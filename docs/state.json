@@ -1,94 +1,4 @@
 {
- "https://www.ilgiornaledellarte.com/Articolo/LEI-La-storia-dellarte-dalla-parte-di-chi-e-guardato": {
-  "title": "LEI. La storia dell’arte dalla parte di chi è guardato",
-  "desc": "LEI. La storia dell’arte dalla parte di chi è guardato",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:12.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/I-fossili-delle-Pampas-riemergono-a-Milano-dopo-anni-la-tecnologia-restituisce-un-tesoro-perduto": {
-  "title": "I fossili delle Pampas riemergono a Milano dopo 80 anni: la tecnologia restituisce un tesoro perduto",
-  "desc": "I fossili delle Pampas riemergono a Milano dopo 80 anni: la tecnologia restituisce un tesoro perduto",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:11.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Da-Carlo-Crivelli-ai-maestri-trapanesi-la-fortuna-del-corallo-nellarte-sacra-a-Brescia": {
-  "title": "Da Carlo Crivelli ai maestri trapanesi, la fortuna del corallo nell’arte sacra a Brescia",
-  "desc": "Da Carlo Crivelli ai maestri trapanesi, la fortuna del corallo nell’arte sacra a Brescia",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:10.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/A-Verona-le-mani-cieche-di-Emilio-Vedova": {
-  "title": "A Verona le «mani cieche» di Emilio Vedova",
-  "desc": "A Verona le «mani cieche» di Emilio Vedova",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:09.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/A-Orvieto-si-studiano-i-paesaggi-degli-Etruschi-e-dellItalia-antica": {
-  "title": "A Orvieto si studiano i paesaggi degli Etruschi e dell’Italia antica",
-  "desc": "A Orvieto si studiano i paesaggi degli Etruschi e dell’Italia antica",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:08.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/La-Cavallerizza-Reale-Il-restauro-delle-scuderie-sabaude-un-nuovo-spazio-per-Torino": {
-  "title": "La Cavallerizza Reale • Il restauro delle scuderie sabaude, un nuovo spazio per Torino",
-  "desc": "La Cavallerizza Reale • Il restauro delle scuderie sabaude, un nuovo spazio per Torino",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:07.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Strenne-di-Natale-LEuropa-e-una-conquista-che-rischiamo-di-perdere": {
-  "title": "Strenne di Natale • L’Europa è una conquista che rischiamo di perdere",
-  "desc": "Strenne di Natale • L’Europa è una conquista che rischiamo di perdere",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:06.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Bella-e-impossibile-citta-non-piu-per-cittadini-": {
-  "title": "Bella e impossibile: città non più per cittadini",
-  "desc": "Bella e impossibile: città non più per cittadini",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:47:05.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/La-Roma-di-Turner-illumina-la-serata-record-di-Sothebys-cinque-nuovi-primati-e-vendite-per-milioni-di-sterline": {
-  "title": "La Roma di Turner illumina la serata record di Sotheby’s: cinque nuovi primati e vendite per 77,9 milioni di sterline",
-  "desc": "La Roma di Turner illumina la serata record di Sotheby’s: cinque nuovi primati e vendite per 77,9 milioni di sterline",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:46:57.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Il-Revenge-Dress-di-Lady-D-venduto-per-oltre-milioni-di-dollari-da-Sothebys": {
-  "title": "Il «Revenge Dress» di Lady D venduto per oltre 7 milioni di dollari da Sotheby’s",
-  "desc": "Il «Revenge Dress» di Lady D venduto per oltre 7 milioni di dollari da Sotheby’s",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:46:56.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Ce-una-lotteria-che-mette-in-palio-un-disegno-di-Henri-Matisse-e-tutti-possono-partecipare": {
-  "title": "C’è una lotteria che mette in palio un disegno di Henri Matisse, e tutti possono partecipare",
-  "desc": "C’è una lotteria che mette in palio un disegno di Henri Matisse, e tutti possono partecipare",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:46:55.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Strenne-di-Natale-La-svolta-della-pittura-su-tela-e-il-ruolo-chiave-di-Venezia": {
-  "title": "Strenne di Natale • La svolta della pittura su tela e il ruolo chiave di Venezia",
-  "desc": "Strenne di Natale • La svolta della pittura su tela e il ruolo chiave di Venezia",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:46:39.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Strenne-di-Natale-Il-segreto-di-Tangeri-tra-fascino-e-contraddizioni": {
-  "title": "Strenne di Natale • Il segreto di Tangeri tra fascino e contraddizioni",
-  "desc": "Strenne di Natale • Il segreto di Tangeri tra fascino e contraddizioni",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:46:38.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Strenne-di-Natale-Oltre-le-mode-del-presente-la-storia-della-pala-daltare-nel-Rinascimento-napoletano": {
-  "title": "Strenne di Natale • Oltre le mode del presente: la storia della pala d’altare nel Rinascimento napoletano",
-  "desc": "Strenne di Natale • Oltre le mode del presente: la storia della pala d’altare nel Rinascimento napoletano",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-10T09:46:37.376673+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Ora-tutta-Roma-e-un-brand-una-maxi-campagna-internazionale-e-il-primo-merchandising-ufficiale-": {
-  "title": "Ora tutta Roma è un brand: una maxi campagna internazionale e il primo merchandising ufficiale",
-  "desc": "Ora tutta Roma è un brand: una maxi campagna internazionale e il primo merchandising ufficiale",
-  "published": "2026-12-10T00:00:00+00:00",
-  "first_seen": "2026-12-11T05:57:14.531555+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Alchimia-e-geografie-del-desiderio-alla-Fondazione-Elpis-di-Milano": {
   "title": "Alchimia e geografie del desiderio alla Fondazione Elpis di Milano",
   "desc": "Fino al 20 dicembre, Ilare e Qeu Meparishvili esplorano la memoria dei luoghi e le pratiche di cura nella mostra di restituzione della terza edizione di Atelier",
@@ -227,18 +137,6 @@
   "published": "2026-12-11T00:00:00+00:00",
   "first_seen": "2026-12-11T23:39:53.718453+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/Larcheostazione-ColosseoFori-imperiali-e-la-piu-bella-del-mondo": {
-  "title": "L’archeostazione Colosseo-Fori imperiali è la più bella del mondo",
-  "desc": "La stazione della metropolitana si è aggiudicata il Prix Versailles 2026, concorrendo con Melbourne, Lione, Napoli, Riyad e Los Angeles",
-  "published": "2026-12-11T00:00:00+00:00",
-  "first_seen": "2026-12-11T23:39:52.718453+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Nuova-vita-per-la-chiesa-veneziana-di-SantAnna-sara-il-Padiglione-della-Santa-Sede-alla-Biennale-di-Architettura-": {
-  "title": "Nuova vita per la chiesa veneziana di Sant’Anna: sarà il Padiglione della Santa Sede alla Biennale di Architettura 2027",
-  "desc": "Dopo anni di abbandono, l’antica chiesa nel sestiere di Castello sarà restituita alla città attraverso il progetto «Ancora qui», frutto della collaborazione tra Agenzia del Demanio, Santa Sede e Comune di Venezia. Un intervento che unisce tutela del patrimonio, architettura contemporanea e partecipazione della comunità",
-  "published": "2026-12-11T00:00:00+00:00",
-  "first_seen": "2026-12-11T23:39:51.718453+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Oltre-i-cliche-Larchivio-di-Lucio-Fontana-a-Milano": {
   "title": "Oltre i cliché. L’archivio di Lucio Fontana a Milano",
   "desc": "Dalla tutela delle opere alla ricerca scientifica, la Fondazione Lucio Fontana conserva e promuove un’eredità che va ben oltre i celebri «Tagli», tra autenticazioni, archivi, pubblicazioni e nuove mostre",
@@ -287,24 +185,6 @@
   "published": "2026-12-12T00:00:00+00:00",
   "first_seen": "2026-12-12T14:53:03.890468+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/A-Bologna-Palazzo-Pepoli-Campogrande-riapre-le-porte-la-dimora-barocca-torna-alla-citta": {
-  "title": "A Bologna Palazzo Pepoli Campogrande riapre le porte: la dimora barocca torna alla città",
-  "desc": "Il 22 dicembre, dopo oltre due anni e mezzo di lavori, il capoluogo emiliano ritrova uno dei suoi palazzi storici più prestigiosi, sede distaccata della Pinacoteca Nazionale. Sono previsti nuovi progetti di valorizzazione e visite accompagnate, nel segno della collaborazione tra Comune e Ministero della Cultura",
-  "published": "2026-12-11T00:00:00+00:00",
-  "first_seen": "2026-12-12T14:52:46.890468+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Mudec-si-chiude-la-collaborazione-con-il-Gruppo-Il-Sole-Ore-dal-la-gestione-culturale-torna-pubblica": {
-  "title": "Mudec, si chiude la collaborazione con il Gruppo Il Sole 24 Ore: dal 2027 la gestione culturale torna pubblica",
-  "desc": "Il Comune di Milano ha delineato un nuovo modello gestionale, approvato dalla Giunta ieri, 10 dicembre, che prevede che dal 26 marzo sarà la direzione scientifica del museo ad assumersi la responsabilità del progetto culturale, come accade in tutti gli altri musei civici",
-  "published": "2026-12-11T00:00:00+00:00",
-  "first_seen": "2026-12-12T14:52:45.890468+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Alle-radici-dellImpressionismo-sulle-tracce-della-Scuola-di-Barbizon": {
-  "title": "Alle radici dell’Impressionismo, sulle tracce della Scuola di Barbizon",
-  "desc": "Il Museo dell’Ottocento di Pescara, che in una sede elegante e accogliente espone la collezione della Fondazione Di Persio-Pallotta, presenta fino a gennaio una",
-  "published": "2026-12-11T00:00:00+00:00",
-  "first_seen": "2026-12-12T14:52:44.890468+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Poulsen-Gallery-un-ponte-narrativo-tra-Copenaghen-e-lItalia": {
   "title": "Poulsen Gallery: un ponte narrativo tra Copenaghen e l’Italia",
   "desc": "Nella capitale danese il gallerista e collezionista Morten Poulsen scommette sulla forza narrativa e sulla maestria tecnica della figurazione italiana: dagli",
@@ -346,12 +226,6 @@
   "desc": "A più di tre anni dall’inizio dei lavori, l’ex Museum of London ha riaperto il 28 novembre nel General Market di Smithfield con ingresso gratuito per essere «un luogo di condivisione e di connessione, di apprendimento e di gioia»",
   "published": "2026-12-13T00:00:00+00:00",
   "first_seen": "2026-12-13T21:50:11.048823+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/LOtello-di-Verdi-conquista-la-Scala-Michieletto-porta-in-scena-la-tragedia-del-nostro-tempo": {
-  "title": "L’«Otello» di Verdi conquista la Scala: Michieletto porta in scena la tragedia del nostro tempo",
-  "desc": "La Prima del 7 dicembre applaude la lettura essenziale e visionaria del regista, tra gelosia, manipolazione e violenza sulle donne, con le grandi interpretazioni di Brian Jagde, Luca Salsi ed Eleonora Buratto",
-  "published": "2026-12-11T00:00:00+00:00",
-  "first_seen": "2026-12-13T21:49:32.048823+00:00"
  },
  "https://www.ilgiornaledellarte.com/Articolo/Tutti-i-vincitori-della-prima-edizione-del-Premio-Olivetti": {
   "title": "Tutti i 12 vincitori della prima edizione del Premio Olivetti",
@@ -478,5 +352,131 @@
   "desc": "Nel 2009, in seguito al terremoto, era stata ricoverata all'Aquila ed esposta al Munda-Museo nazionale dell’Aquila nella sede provvisoria dell'ex Mattatoio",
   "published": "2026-12-14T00:00:00+00:00",
   "first_seen": "2026-12-14T14:21:48.787164+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Muzeum-Susch-larte-apparentemente-fuori-dalle-grandi-traiettorie-Intervista-a-Grazyna-Kulczyk": {
+  "title": "Muzeum Susch: l’arte (apparentemente) fuori dalle grandi traiettorie. Intervista a Grażyna Kulczyk",
+  "desc": "La fondatrice ci racconta il museo nel cuore delle Alpi svizzere, tra collezione, artiste da scoprire e imminenti novità",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:04:03.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/MontSaintMichel-cambia-la-gestione-dellabbazia-e-dei-bastioni-il-complesso-passa-sotto-un-unico-ente": {
+  "title": "Mont-Saint-Michel, cambia la gestione dell’abbazia e dei bastioni: il complesso passa sotto un unico ente",
+  "desc": "È quanto stabilisce il decreto pubblicato il 13 dicembre sul Journal officiel francese, che affida la responsabilità all’Établissement public du Mont-Saint-Michel, già gestore degli spazi circostanti mentre il Centre des monuments nationaux si occupava del monastero benedettino e delle mura",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:04:02.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Luxor-scoperta-una-tomba-di-anni-con-un-raro-corredo-funerario": {
+  "title": "Luxor, scoperta una tomba di 3.500 anni con un raro corredo funerario",
+  "desc": "All’interno del sepolcro individuato nell’area dell’Asasif orientale, sulla riva occidentale del Nilo, arredi lignei, vasi canopi e oggetti rituali restituiscono uno spaccato della cultura materiale e delle credenze funerarie dell’élite tebana alla vigilia del Nuovo Regno",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:04:01.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/A-Bitti-il-canto-a-tenore-diventa-museo-e-incontra-la-Sound-Art": {
+  "title": "A Bitti il canto a tenore diventa museo e incontra la Sound Art",
+  "desc": "Nell’antica caserma dei Carabinieri nasce il Museo del Suono e del Canto a Tenore, uno spazio che mette in relazione una tradizione orale millenaria e le sperimentazioni sonore contemporanee. Un progetto ambizioso che ha l’obiettivo di fare di un piccolo paese della Barbagia un punto di riferimento internazionale per la ricerca sul suono",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:04:00.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/NOMAD-compie-dieci-anni-sulle-piste-di-St-Moritz": {
+  "title": "NOMAD compie dieci anni sulle piste di St. Moritz",
+  "desc": "Dall’11 al 14 febbraio 2027, la fiera itinerante di design da collezione inaugura il suo secondo decennio con un campus alpino di cinquemila metri quadrati tra il centro cittadino e lo Chalet Salastrains",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:59.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Al-MAGA-la-rivoluzione-futurista-della-pubblicita": {
+  "title": "Al MA*GA la rivoluzione futurista della pubblicità",
+  "desc": "Dalla collaborazione di Depero con Campari alle invenzioni grafiche di Bruno Munari, una mostra attinge alla collezione della Fondazione Massimo e Sonia Cirulli per raccontare il sodalizio tra arte, industria e comunicazione nell'Italia del Novecento",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:58.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Oriente-e-presente-al-Mao-di-Torino-da-luogo-di-conservazione-e-trasmissione-a-spazio-di-comunanza": {
+  "title": "Oriente e presente al Mao di Torino, da luogo di conservazione e trasmissione a spazio di comunanza",
+  "desc": "Il re è seminudo • La sfida di un museo è rendere il patrimonio accessibile e necessario alla vita collettiva della comunità",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:57.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Scoperta-unaltra-testimonianza-della-Urbs-Picta-in-quella-che-fu-la-prima-enoteca-di-Verona": {
+  "title": "Scoperta un’altra testimonianza della Urbs Picta in quella che fu la prima enoteca di Verona",
+  "desc": "Durante i restauri del cinquecentesco Palazzo Giuliari Torneri, interamente a carica del proprietario, sono emersi lacerti di affreschi sotto gli intonaci della facciata: c’è chi avanza l’attribuzione a Paolo Farinati",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:56.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Castel-SantElmo-Certosa-di-San-Martino-e-Museo-Duca-di-Martina-la-nuova-vita-dei-Musei-nazionali-del-Vomero": {
+  "title": "Castel Sant’Elmo, Certosa di San Martino e Museo Duca di Martina: la nuova vita dei Musei nazionali del Vomero",
+  "desc": "Per la direttrice Almerinda Padricelli «può essere molto più di una tappa panoramica: un luogo in cui fermarsi e scoprire quante storie di Napoli si incontrano sulla stessa collina»",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:55.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Creta-al-via-il-restauro-della-necropoli-minoica-di-Fourni": {
+  "title": "Creta, al via il restauro della necropoli minoica di Fourni",
+  "desc": "Il progetto, annunciato dal Ministero della Cultura greco, punta a preservare uno dei complessi funerari più significativi dell’Età del Bronzo nell’isola e a renderlo maggiormente accessibile al pubblico",
+  "published": "2026-12-14T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:53.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/A-Trento-Nicolo-Dorigati-e-il-Barocco-dei-Lodron": {
+  "title": "A Trento Nicolò Dorigati e il Barocco dei Lodron",
+  "desc": "Al Museo Diocesano Tridentino la prima monografica sul pittore ricompone virtualmente l’altare di Santa Croce e ripercorre il suo legame con il conte Carlo Ferdinando Lodron",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:52.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-Giappone-immaginato-di-Henri-Guerard-lincisore-che-conquisto-Van-Gogh": {
+  "title": "Il Giappone immaginato di Henri Guérard, l’incisore che conquistò Van Gogh",
+  "desc": "Dal 22 gennaio al 27 giugno 2027, il Van Gogh Museum di Amsterdam dedica una mostra all’incisore francese. Dalle illustrazioni per Louis Gonse alla fascinazione",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:51.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Quante-mani-servono-per-fare-arte-La-risposta-di-Antonio-Marras": {
+  "title": "Quante mani servono per fare arte? La risposta di Antonio Marras",
+  "desc": "Oltre 80 ceramiche di Antonio Marras dialogano con la collezione permanente del Museo della Ceramica di Nuoro. Dal rapporto con Maria Lai alla collaborazione",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:50.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Trame-dinverno-tra-simboli-ancestrali-e-astrazioni-geometriche": {
+  "title": "Trame d’inverno tra simboli ancestrali e astrazioni geometriche",
+  "desc": "La mostra «Alberi e Stelle dal Caucaso» riunisce quaranta rarissimi esemplari del XVIII e XIX secolo in un viaggio nel tempo dove l'arte tessile dialoga con",
+  "published": "2026-12-14T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:49.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Milano-e-il-Giappone-una-storia-di-affinita-tra-arte-design-e-artigianato": {
+  "title": "Milano e il Giappone: una storia di affinità tra arte, design e artigianato",
+  "desc": "Nel 160mo anniversario delle relazioni diplomatiche fra Italia e Giappone, Milano offre l’occasione per ripercorrere il legame dei grandi maestri del design italiano con la cultura nipponica, da Vico Magistretti a Ettore Sottsass e Michele De Lucchi. Fra mostre, esperienze progettuali e tradizioni manifatturiere, una riflessione sul valore del lavoro manuale e sui confini sempre più permeabili fra artigianato, design e arte contemporanea.",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:44.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-ritorno-a-casa-di-Bellini-e-il-futuro-del-MarteS-Stefano-Sorlini-Oggi-non-arricchiamo-piu-una-collezione-privata-ma-un-museo": {
+  "title": "Il ritorno a casa di Bellini e il futuro del MarteS. Stefano Sorlini: «Oggi non arricchiamo più una collezione privata, ma un museo»",
+  "desc": "Dopo tre anni di assenza e un importante intervento di restauro, la «Madonna Sorlini» di Giovanni Bellini torna al MarteS di Calvagese della Riviera. Con il presidente della Fondazione Luciano Sorlini ripercorriamo le tappe del recupero del dipinto, le politiche di conservazione, le nuove acquisizioni e i progetti scientifici ed espositivi di una delle maggiori raccolte italiane di pittura veneta e veneziana.",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:43.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Grandi-mostre-da-Mary-Cassatt-ad-Ana-Mendieta-lanno-attraverso-le-sue-protagoniste": {
+  "title": "Grandi mostre 2027: da Mary Cassatt ad Ana Mendieta: l'anno attraverso le sue protagoniste",
+  "desc": "Mary Cassatt a Londra, Alice Neel a Düsseldorf, Anne Truitt a Madrid, Lynda Benglis a Basilea, Eva Hesse e Ana Mendieta al MoMA. Il calendario espositivo del 2027 offre numerose occasioni per approfondire il contributo delle artiste alla storia della modernità. Dalle protagoniste del Cavaliere azzurro alle avanguardie latinoamericane, dalle sperimentazioni tessili di Olga de Amaral e Isabella Ducrot alle ricerche delle artiste giapponesi del dopoguerra, quindici appuntamenti internazionali attraverso cui osservare anche le trasformazioni della storiografia e del collezionismo.",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:42.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Da-Piero-della-Francesca-a-Monet-le-grandi-mostre-che-segneranno-il-": {
+  "title": "Da Piero della Francesca a Monet: le grandi mostre che segneranno il 2027",
+  "desc": "Monet alla Tate Modern, Mondrian ed Eva Hesse al MoMA, Giacometti a Milano, Lynda Benglis e le avanguardie femminili latinoamericane a Basilea, Ibrahim Mahama e Luc Tuymans ad Amsterdam. Il calendario internazionale delle mostre del 2027 restituisce una storia dell’arte sempre più articolata nelle sue geografie, nei suoi linguaggi e nei suoi protagonisti. Dalle grandi retrospettive alle riletture del Novecento, dalla fotografia alle culture indigene, dall’archeologia al design, un itinerario attraverso gli appuntamenti già annunciati dai musei e dalle istituzioni culturali.",
+  "published": "2026-12-14T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:41.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/La-rivoluzione-di-san-Francesco-e-Giotto-attraverso-lobiettivo-di-Tacita-Dean-a-Santa-Croce-il-film-Buon-fresco": {
+  "title": "La rivoluzione di san Francesco e Giotto attraverso l’obiettivo di Tacita Dean: a Santa Croce il film «Buon fresco»",
+  "desc": "L’artista britannica ha filmato dettagli, pennellate e texture degli affreschi della Basilica superiore di Assisi con l’intento di «diventare l’occhio di Giotto», restituendo allo spettatore particolari difficilmente percepibili a una visione ordinaria e instaurando un rapporto ravvicinato con la materia pittorica e l’atto creativo. In occasione dell’ottavo centenario dalla morte del Santo sarà proiettato a Firenze",
+  "published": "2026-12-14T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:40.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Dalla-tutela-allimpatto-i-musei-alla-ricerca-di-una-nuova-legittimazione": {
+  "title": "Dalla tutela all’impatto: i musei alla ricerca di una nuova legittimazione",
+  "desc": "La fiducia dei cittadini resta alta ma oggi le istituzioni sono chiamate a far valere il loro contributo a salute, coesione sociale, occupazione, rigenerazione urbana. Con il rischio, alla lunga, di compromettere reputazione e legittimità",
+  "published": "2026-12-15T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:36.300841+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Intesa-Sanpaolo-e-Valore-Italia-unalleanza-per-formare-i-restauratori-di-domani": {
+  "title": "Intesa Sanpaolo e Valore Italia, un’alleanza per formare i restauratori di domani",
+  "desc": "L’accordo, relativo all’anno accademico 2026-2027, sosterrà il corso quinquennale a ciclo unico per Restauratore di Beni Culturali, offrendo agli studenti la possibilità di confrontarsi direttamente con interventi di conservazione e restauro su opere appartenenti al patrimonio storico-artistico della Banca",
+  "published": "2026-12-14T00:00:00+00:00",
+  "first_seen": "2026-12-15T12:03:35.300841+00:00"
  }
 }
