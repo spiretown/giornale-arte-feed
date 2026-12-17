@@ -1,34 +1,4 @@
 {
- "https://www.ilgiornaledellarte.com/Articolo/Tutti-i-vincitori-della-prima-edizione-del-Premio-Olivetti": {
-  "title": "Tutti i 12 vincitori della prima edizione del Premio Olivetti",
-  "desc": "La cerimonia di premiazione è avvenuta domenica 13 dicembre a Pistoia, alla presenza del ministro Alessandro Giuli, durante la giornata conclusiva del primo Salone italiano delle Riviste",
-  "published": "2026-12-14T00:00:00+00:00",
-  "first_seen": "2026-12-14T14:22:14.787164+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Leonardo-a-Milano-una-visita-piu-informata-ma-minimalista-allUltima-cena": {
-  "title": "Leonardo a Milano: una visita più informata (ma minimalista) all’«Ultima cena»",
-  "desc": "Percorso di 40 minuti, 45 ingressi per turno e illuminazione rinnovata. Il direttore di Brera Angelo Crespi racconta il nuovo Cenacolo Vinciano: «La tecnologia non deve sovrastare Leonardo»",
-  "published": "2026-12-14T00:00:00+00:00",
-  "first_seen": "2026-12-14T14:22:13.787164+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Aggiudicazioni-milionarie-per-la-Design-Week": {
-  "title": "Aggiudicazioni milionarie per la Design Week",
-  "desc": "I coniugi Lalanne dominano la settimana delle aste invernali con il «Gorille de Sûreté I» venduto a oltre 10 milioni; boom anche per Judy Kensley McKie e Tiffany Studios",
-  "published": "2026-12-14T00:00:00+00:00",
-  "first_seen": "2026-12-14T14:22:12.787164+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Il-Terzo-Paradiso-di-Pistoletto-a-Coppede-Toti-Scialoja-uno-spettacolo-per-Marinetti-Aqua-allEur": {
-  "title": "Il Terzo Paradiso di Pistoletto a Coppedè, Toti Scialoja, uno spettacolo per Marinetti, Aqua all’Eur",
-  "desc": "Dalle esposizioni dedicate ai protagonisti dell’arte del Novecento agli appuntamenti teatrali e alle grandi produzioni per il pubblico di tutte le età: un",
-  "published": "2026-12-14T00:00:00+00:00",
-  "first_seen": "2026-12-14T14:22:11.787164+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Alessandro-Teoldi-racconta-la-sua-pittura-fatta-di-piccole-cose": {
-  "title": "Alessandro Teoldi racconta la sua pittura, fatta di piccole cose",
-  "desc": "In occasione della personale «Le piccole cose», da Sorry We’re Closed a Bruxelles, l’artista ripercorre la sua ricerca sul collage inteso come un modo per fare casa, ovunque, un ritaglio alla volta",
-  "published": "2026-12-14T00:00:00+00:00",
-  "first_seen": "2026-12-14T14:22:10.787164+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Muzeum-Susch-larte-apparentemente-fuori-dalle-grandi-traiettorie-Intervista-a-Grazyna-Kulczyk": {
   "title": "Muzeum Susch: l’arte (apparentemente) fuori dalle grandi traiettorie. Intervista a Grażyna Kulczyk",
   "desc": "La fondatrice ci racconta il museo nel cuore delle Alpi svizzere, tra collezione, artiste da scoprire e imminenti novità",
@@ -208,18 +178,6 @@
   "desc": "Alla Fondazione Biscozzi | Rimbaud di Lecce la presentazione della prima monografia dedicata all’artista piacentino, firmata da Lorenzo Madaro ed edita da Magonza",
   "published": "2026-12-15T00:00:00+00:00",
   "first_seen": "2026-12-16T05:58:52.259044+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Giovanni-Bazoli-presenta-a-Vicenza-Vita-eterna-Conversazioni-con-i-miei-nipoti": {
-  "title": "Giovanni Bazoli presenta a Vicenza «Vita eterna. Conversazioni con i miei nipoti»",
-  "desc": "Nel volume, che sarà presentato il 17 dicembre alle Gallerie d’Italia-Vicenza, l’autore dialoga con i giovani interlocutori affrontando le questioni che attraversano il rapporto contemporaneo con la fede",
-  "published": "2026-12-15T00:00:00+00:00",
-  "first_seen": "2026-12-16T05:58:51.259044+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Moni-Ovadia-Non-possiamo-restare-indifferenti-davanti-al-destino-del-pianeta": {
-  "title": "Moni Ovadia: «Non possiamo restare indifferenti davanti al destino del pianeta»",
-  "desc": "Dall’Enciclica di Papa Francesco all’emergenza climatica, dalle disuguaglianze sociali ai rischi dell’Intelligenza Artificiale: il regista e attore racconta il suo impegno per risvegliare le coscienze e richiamare l’umanità alle proprie responsabilità verso le generazioni future",
-  "published": "2026-12-15T00:00:00+00:00",
-  "first_seen": "2026-12-16T05:58:43.259044+00:00"
  },
  "https://www.ilgiornaledellarte.com/Articolo/AllAccademia-Nazionale-di-San-Luca-Toti-Scialoja-e-il-tempo-ritrovato-della-pittura": {
   "title": "All’Accademia Nazionale di San Luca Toti Scialoja e il tempo ritrovato della pittura",
@@ -478,5 +436,47 @@
   "desc": "Andrea Penzo e Cristina Fiore hanno dedicato un libro alla storia imprenditoriale e artistica della fornace muranese Berengo Studio, oggi spazio espositivo e sede del futuro museo",
   "published": "2026-12-17T00:00:00+00:00",
   "first_seen": "2026-12-17T13:18:46.117034+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Cinecitta-per-tutti-Antico-Forno-Roscioli-per-il-giardino-Cairoli-concerti-e-romanze": {
+  "title": "Cinecittà per tutti, Antico Forno Roscioli per il giardino Cairoli, concerti e romanze",
+  "desc": "Tre serate alla scoperta della magia del cinema, un’iniziativa per la valorizzazione di uno spazio verde nel cuore della Capitale e appuntamenti musicali tra atmosfere natalizie, melodie russe e grandi voci della lirica",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:35.321979+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Sorpresa-sotto-lAlbero-per-gli-amanti-del-contemporaneo-della-citta-di-Nizza-il-dicembre-riapre-il-Mamac": {
+  "title": "Sorpresa sotto l’Albero per gli amanti del contemporaneo della città di Nizza: il 22 dicembre riapre il Mamac",
+  "desc": "Dopo tre anni di chiusura, il Musée d'Art Moderne et d’Art Contemporain torna ad accogliere il pubblico con un nuovo allestimento su 2.700 metri quadrati. Sei sezioni tematiche, maggiore spazio alla scena artistica locale e una rinnovata attenzione alle artiste. È il primo passo verso la riqualificazione complessiva dell’edificio",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:34.321979+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Cresce-lenergia-dei-musei-sempre-piu-luoghi-di-inclusione-e-benessere-con-oltre-milioni-di-visitatori": {
+  "title": "Cresce l’energia dei musei, sempre più luoghi di inclusione e benessere con oltre 140 milioni di visitatori",
+  "desc": "Presentato il rapporto promosso dal Ministero della Cultura, attraverso il Dipartimento per le attività culturali, realizzato insieme alla Scuola nazionale del patrimonio e delle attività culturali. Tra le novità figurano i dati dedicati alle imprese culturali e creative e gli indicatori sul rapporto tra cultura, benessere e turismo",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:33.321979+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-volo-impossibile-dellangelo-di-Emma-Dante-quando-la-famiglia-diventa-una-prigione": {
+  "title": "Il volo impossibile dell’angelo di Emma Dante: quando la famiglia diventa una prigione",
+  "desc": "L’opera teatrale «L’angelo del Focolare» è in scena al Teatro degli Animosi di Carrara sabato 19 e domenica 20 dicembre",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:32.321979+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-Tessuto-di-Vallegloria-E-un-manufatto-fatimide-del-XII-secolo-Ora-se-ne-sta-occupando-lOpificio-delle-Pietre-Dure": {
+  "title": "Il «Tessuto di Vallegloria»? È un manufatto fatimide del XII secolo. Ora se ne sta occupando l’Opificio delle Pietre Dure",
+  "desc": "Dopo secoli di custodia nel monastero delle clarisse di Spello, in Umbria, il prezioso tessile è arrivato nell’istituto specializzato fiorentino per essere studiato e restaurato. Le prime indagini suggeriscono una possibile origine nell’Egitto del Millecento",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:31.321979+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/La-modernita-dimenticata-di-Vienna-quando-larchitettura-divento-una-questione-sociale": {
+  "title": "La modernità dimenticata di Vienna: quando l’architettura diventò una questione sociale",
+  "desc": "Dagli interni perturbanti di Anna Viebrock all’esperimento della Vienna Rossa, la mostra al Mak riporta alla luce un’idea di città in cui il diritto alla casa,",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:30.321979+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Gianni-Dessi-firma-la-Porta-della-Speranza-del-carcere-Regina-Coeli-un-simbolo-di-incontro-e-rinascita": {
+  "title": "Gianni Dessì firma la Porta della Speranza del carcere Regina Coeli, un simbolo di incontro e rinascita",
+  "desc": "La quarta opera che crea un ponte tra la Casa Circondariale e la città è stata inaugurata nell’ambito del progetto internazionale promosso dalla Fondazione Gravissimum Educationis, con il patrocinio del Dicastero per la Cultura e l’Educazione della Santa Sede, in collaborazione con Ministero della Giustizia",
+  "published": "2026-12-17T00:00:00+00:00",
+  "first_seen": "2026-12-17T19:46:29.321979+00:00"
  }
 }
