@@ -1,22 +1,4 @@
 {
- "https://www.ilgiornaledellarte.com/Articolo/Muzeum-Susch-larte-apparentemente-fuori-dalle-grandi-traiettorie-Intervista-a-Grazyna-Kulczyk": {
-  "title": "Muzeum Susch: l’arte (apparentemente) fuori dalle grandi traiettorie. Intervista a Grażyna Kulczyk",
-  "desc": "La fondatrice ci racconta il museo nel cuore delle Alpi svizzere, tra collezione, artiste da scoprire e imminenti novità",
-  "published": "2026-12-15T00:00:00+00:00",
-  "first_seen": "2026-12-15T12:04:03.300841+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/MontSaintMichel-cambia-la-gestione-dellabbazia-e-dei-bastioni-il-complesso-passa-sotto-un-unico-ente": {
-  "title": "Mont-Saint-Michel, cambia la gestione dell’abbazia e dei bastioni: il complesso passa sotto un unico ente",
-  "desc": "È quanto stabilisce il decreto pubblicato il 13 dicembre sul Journal officiel francese, che affida la responsabilità all’Établissement public du Mont-Saint-Michel, già gestore degli spazi circostanti mentre il Centre des monuments nationaux si occupava del monastero benedettino e delle mura",
-  "published": "2026-12-15T00:00:00+00:00",
-  "first_seen": "2026-12-15T12:04:02.300841+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Luxor-scoperta-una-tomba-di-anni-con-un-raro-corredo-funerario": {
-  "title": "Luxor, scoperta una tomba di 3.500 anni con un raro corredo funerario",
-  "desc": "All’interno del sepolcro individuato nell’area dell’Asasif orientale, sulla riva occidentale del Nilo, arredi lignei, vasi canopi e oggetti rituali restituiscono uno spaccato della cultura materiale e delle credenze funerarie dell’élite tebana alla vigilia del Nuovo Regno",
-  "published": "2026-12-15T00:00:00+00:00",
-  "first_seen": "2026-12-15T12:04:01.300841+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/La-Torre-di-Pisa-si-raddrizza-ancora-che-cosa-dicono-gli-scienziati": {
   "title": "La Torre di Pisa si raddrizza ancora: che cosa dicono gli scienziati",
   "desc": "Ventiquattro accelerometri, dieci deformometri e 125 capisaldi topografici sorvegliano la Torre di Pisa. A venticinque anni dal grande intervento di consolidamento, le misurazioni documentano una progressiva riduzione dell’inclinazione, equivalente a uno spostamento della sommità di meno di mezzo millimetro all’anno nell’ultimo quinquennio.",
@@ -478,5 +460,23 @@
   "desc": "Fino al 7 febbraio un’esposizione narra la vita quotidiana nel castello di Brisighella attraverso i reperti recuperati nel pozzo della rocca. In mostra",
   "published": "2026-12-18T00:00:00+00:00",
   "first_seen": "2026-12-18T17:44:44.062297+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Nelle-gallerie-di-Sos-Enattos-in-provincia-di-Nuoro-si-scava-per-osservare-luniverso": {
+  "title": "Nelle gallerie di Sos Enattos, in provincia di Nuoro, si scava per osservare l’universo",
+  "desc": "Dalle miniere di piombo, argento e zinco alla candidatura italiana per l’Einstein Telescope, il futuro osservatorio europeo per le onde gravitazionali",
+  "published": "2026-12-19T00:00:00+00:00",
+  "first_seen": "2026-12-19T12:24:13.671349+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Al-Castello-di-Novara-la-moda-racconta-la-societa": {
+  "title": "Al Castello di Novara la moda racconta la società",
+  "desc": "Fino al 4 aprile 2027 dipinti, abiti e accessori raccontano come il fashion ha seguito i cambiamenti della vita delle persone, da Appiani a Hayez, da Boldini agli anni Venti",
+  "published": "2026-12-19T00:00:00+00:00",
+  "first_seen": "2026-12-19T12:24:12.671349+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Limmagine-pubblica-degli-Este-i-faraoni-del-Po": {
+  "title": "L’immagine pubblica degli Este, i faraoni del Po",
+  "desc": "Una chiave di lettura suggestiva che invita a guardare al Governo estense attraverso la proiezione dell’antico Egitto sulla Pianura Padana, dove il controllo delle acque era il fulcro stesso dell’autorità",
+  "published": "2026-12-19T00:00:00+00:00",
+  "first_seen": "2026-12-19T12:24:11.671349+00:00"
  }
 }
