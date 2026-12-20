@@ -89,24 +89,6 @@
   "published": "2026-12-16T00:00:00+00:00",
   "first_seen": "2026-12-16T17:21:02.024787+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/Palazzo-Altemps-celebra-Nino-Migliori-il-ragazzo-venuto-dal-futuro": {
-  "title": "Palazzo Altemps celebra Nino Migliori, il ragazzo venuto dal futuro",
-  "desc": "La mostra in corso fino al 28 febbraio chiude le celebrazioni italiane del centesimo compleanno dell’artista nell’anno in cui ricorre anche il bicentenario",
-  "published": "2026-12-16T00:00:00+00:00",
-  "first_seen": "2026-12-16T17:21:01.024787+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Lultima-Arcadia-inglese-va-allincanto": {
-  "title": "L’ultima Arcadia inglese va all’incanto",
-  "desc": "Il 10 e 11 febbraio nella sede londinese di Christie’s, andranno in vendita circa 450 lotti raccolti in oltre trent’anni per arredare una dimora georgiana nel Wiltshire. Tra antichi maestri fiamminghi, ebanisteria di Chippendale e provenienze aristocratiche emerge il ritratto di un collezionismo ormai raro",
-  "published": "2026-12-16T00:00:00+00:00",
-  "first_seen": "2026-12-16T17:21:00.024787+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Trionfo-di-un-FP-Journe-Octa-Calendrier-battuto-allasta-a-euro-": {
-  "title": "Trionfo di un F.P. Journe Octa Calendrier battuto all'asta a 272.400 euro",
-  "desc": "L'orologio in platino quasi quadruplica la base d'asta da Finarte. La vendita del 14 dicembre totalizza oltre 1,93 milioni di euro",
-  "published": "2026-12-16T00:00:00+00:00",
-  "first_seen": "2026-12-16T17:20:59.024787+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Dorotheum-chiude-il-con-il-miglior-bilancio-della-sua-storia-trainato-dai-record-di-Oppenheimer-e-Walde": {
   "title": "Dorotheum chiude il 2026 con il miglior bilancio della sua storia, trainato dai record di Oppenheimer e Walde",
   "desc": "La casa d’aste viennese si avvia a chiudere il miglior anno di sempre grazie a una rete internazionale sempre più decisiva e a una serie di primati, guidati dai 3,55 milioni di euro raggiunti dal «Quartetto Hess» di Max Oppenheimer",
@@ -478,5 +460,23 @@
   "desc": "Venduta da Julien’s Auctions ad Abu Dhabi per 13,33 milioni di dollari, la celebre giacca indossata da Michael Jackson nel videoclip del 1983 ha moltiplicato per oltre sette volte il prezzo raggiunto nel 2011. Il debutto mediorientale della casa d’aste ha generato vendite per oltre 40 milioni di dollari, confermando il crescente peso economico degli oggetti legati alla cultura popolare.",
   "published": "2026-12-19T00:00:00+00:00",
   "first_seen": "2026-12-19T23:54:28.625649+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Sotto-le-ridipinture-del-dopoguerra-la-Napoli-di-Murat-Riapre-la-Cappella-di-Palazzo-Reale": {
+  "title": "Sotto le ridipinture del dopoguerra, la Napoli di Murat. Riapre la Cappella di Palazzo Reale",
+  "desc": "Dopo oltre due anni di lavori e un investimento superiore ai due milioni di euro, riapre al pubblico la Cappella di Palazzo Reale. Il restauro ha recuperato la policromia neoclassica voluta durante il regno di Gioacchino Murat e restituito leggibilità agli angeli di Giacomo del Po, conservando le tracce dei bombardamenti del 1943 e delle successive ricostruzioni.",
+  "published": "2026-12-20T00:00:00+00:00",
+  "first_seen": "2026-12-20T05:13:10.272253+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-dellarte-fuori-dalle-rotte-consuete-tra-Bruegel-Superflex-e-la-rivoluzione-culturale-di-Lusanga": {
+  "title": "Il 2027 dell’arte fuori dalle rotte consuete, tra Bruegel, Superflex e la rivoluzione culturale di Lusanga",
+  "desc": "Ad Amsterdam si rilegge la biografia artistica di Marc Chagall, ad Anversa si indagano i proverbi dipinti da Bruegel e si celebrano i cent’anni di Pierre Alechinsky. Ad Atene va in scena il teatro di William Kentridge, mentre in Congo nasce una collezione di proprietà dei lavoratori delle piantagioni. E a giugno, dopo cinque anni, torna documenta. Un itinerario fra dieci città e tre continenti, da gennaio a settembre.",
+  "published": "2026-12-20T00:00:00+00:00",
+  "first_seen": "2026-12-20T05:13:09.272253+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Il-prezzo-della-liberta-di-scrivere-darte": {
+  "title": "Il prezzo della libertà di scrivere d’arte",
+  "desc": "Tra memoria professionale e pamphlet, il giornalista racconta un mestiere esposto alla fretta, alla precarietà e alle pressioni del sistema. Le pagine più incisive riguardano il lavoro quotidiano: selezionare le notizie, incontrare gli artisti, assumersi la responsabilità di un giudizio. E trovare le condizioni per continuare a farlo.",
+  "published": "2026-12-20T00:00:00+00:00",
+  "first_seen": "2026-12-20T05:13:08.272253+00:00"
  }
 }
