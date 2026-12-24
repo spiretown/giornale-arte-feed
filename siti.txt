@@ -14,5 +14,5 @@
 #
 # PER TOGLIERE UN SITO: cancella la sua riga (o mettici # davanti).
 # Le righe che iniziano con # sono ignorate.
-https://informazionediagonale.it/archivio | <a class="archive-cover" href="
+https://informazionediagonale.it/archivio | /instagram-
 https://millionaire.it/
