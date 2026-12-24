@@ -1,10 +1,4 @@
 {
- "https://www.ilgiornaledellarte.com/Articolo/Una-Maddalena-prima-di-diventare-santa-Un-nuovo-foglio-per-Raffaellino-del-Garbo": {
-  "title": "Una Maddalena prima di diventare santa? Un nuovo foglio per Raffaellino del Garbo",
-  "desc": "Presentato alla Galleria Matheria di Roma un foglio dei primi del Cinquecento proveniente da una collezione privata. Pierluigi Carofano e Alessandro Del Priori ne propongono l’attribuzione al pittore fiorentino. Tra i confronti, una testa femminile leonardesca degli Uffizi e la Maddalena di un tondo della National Gallery di Londra. Ancora da ricostruire la storia collezionistica dell’opera.",
-  "published": "2026-12-20T00:00:00+00:00",
-  "first_seen": "2026-12-19T23:54:35.625649+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Van-Gogh-guida-la-classifica-delle-opere-darte-piu-costose-vendute-in-asta-nel-": {
   "title": "Van Gogh guida la classifica delle opere d’arte più costose vendute in asta nel 2026",
   "desc": "Sbloccato dalle grandi collezioni private e dalle garanzie finanziarie, il mercato riparte con due aste storiche a New York e dieci capolavori oltre i 50 milioni di dollari",
@@ -107,12 +101,6 @@
   "published": "2026-12-21T00:00:00+00:00",
   "first_seen": "2026-12-21T21:07:49.280795+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/Guggenheim-di-New-York-nuovi-tagli-al-personale-cancellati-posti-di-lavoro": {
-  "title": "Guggenheim di New York, nuovi tagli al personale: cancellati 36 posti di lavoro",
-  "desc": "Il museo riduce del 14 per cento il proprio organico per affrontare le difficoltà finanziarie. I licenziamenti coinvolgono anche i dipartimenti di curatela, conservazione e didattica, mentre cresce il malcontento tra i lavoratori. È una situazione che contrasta con l’apertura della nuova e imponente sede di Abu Dhabi",
-  "published": "2026-12-21T00:00:00+00:00",
-  "first_seen": "2026-12-21T21:07:48.280795+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/I-LOVE-ABRUZZO-addirittura-unisola": {
   "title": "I LOVE ABRUZZO 2026, addirittura un’isola!",
   "desc": "La mostra è uno degli ultimi appuntamenti di L’Aquila Capitale della Cultura 2026 e si dipanerà negli spazi di Palazzo Ex ONMI fino al 14 febbraio 2027",
@@ -160,12 +148,6 @@
   "desc": "Pensare e agire insieme dà a un intero sistema maggiore forza, riconoscibilità, credibilità e potenza comunicativa",
   "published": "2026-12-22T00:00:00+00:00",
   "first_seen": "2026-12-22T10:23:58.794379+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Parchi-e-giardini-marchigiani-la-storia-del-paesaggio-tra-natura-e-progetto": {
-  "title": "Parchi e giardini marchigiani: la storia del paesaggio tra natura e progetto",
-  "desc": "Dai giardini di agrumi del Piceno ai parchi ottocenteschi, fino agli spazi dedicati alla memoria dei caduti: sette luoghi nelle Marche raccontano il rapporto tra uomo, natura e territorio, attraverso forme diverse di progettazione del paesaggio",
-  "published": "2026-12-21T00:00:00+00:00",
-  "first_seen": "2026-12-22T10:23:56.794379+00:00"
  },
  "https://www.ilgiornaledellarte.com/Articolo/Lex-Chiesa-di-SantApollonia-a-Ferrara-sara-una-casa-antica-per-le-arti-contemporanee": {
   "title": "L’ex Chiesa di Sant’Apollonia a Ferrara sarà una casa antica per le arti contemporanee",
@@ -478,5 +460,23 @@
   "desc": "A Palazzo Starita, a Bari, 100 fotografie ripercorrono cinquant’anni di ricerca della fotografa palermitana: dalle guerre di mafia ai ritratti degli",
   "published": "2026-12-24T00:00:00+00:00",
   "first_seen": "2026-12-24T10:33:45.327951+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Complesso-di-SantAgostino-a-Genova-oltre-milioni-per-restituirlo-alla-citta": {
+  "title": "Complesso di Sant’Agostino a Genova, oltre 22 milioni per restituirlo alla città",
+  "desc": "Approvato dalla Giunta comunale il progetto di fattibilità per il recupero e il restauro del sito nel centro storico del capoluogo ligure. Previsti il miglioramento dell’accessibilità, l’efficientamento energetico e la riapertura degli spazi museali e dell’antica chiesa",
+  "published": "2026-12-24T00:00:00+00:00",
+  "first_seen": "2026-12-24T13:10:36.496457+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Fondazione-Prada-al-Cinema-Godard-un-gennaio-tra-visioni-radicali-e-nuovi-linguaggi": {
+  "title": "Fondazione Prada, al Cinema Godard un gennaio tra visioni radicali e nuovi linguaggi",
+  "desc": "Da Gaspar Noé a Beatrice Gibson, passando per Liam Erlach: incontri, retrospettive e anteprime compongono il calendario del mese, tra cinema d’autore, ricerca artistica e contaminazioni interdisciplinari",
+  "published": "2026-12-24T00:00:00+00:00",
+  "first_seen": "2026-12-24T13:10:35.496457+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Erwin-Wurm-e-il-ritratto-dellex-presidente-del-Consiglio-nazionale-austriaco-contestati-i-mila-euro-della-commissione-pubblica": {
+  "title": "Erwin Wurm e il ritratto dell’ex presidente del Consiglio nazionale austriaco: contestati i 30mila euro della commissione pubblica",
+  "desc": "A innescare la polemica non è stata soltanto la lettura dell’immagine, giudicata da alcuni una provocazione, bensì soprattutto il suo costo, una cifra corrispondente al limite previsto per le commissioni artistiche affidate dagli ex presidenti del Parlamento",
+  "published": "2026-12-24T00:00:00+00:00",
+  "first_seen": "2026-12-24T13:10:34.496457+00:00"
  }
 }
