@@ -89,12 +89,6 @@
   "published": "2026-12-22T00:00:00+00:00",
   "first_seen": "2026-12-22T19:24:23.045244+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/A-Saqqara-la-presunta-tomba-di-Khaemuaset-quarto-figlio-di-Ramesse-II": {
-  "title": "A Saqqara la presunta tomba di Khaemuaset, quarto figlio di Ramesse II",
-  "desc": "Nella parte meridionale del sito egiziano un pozzo con due camere al fondo ha restituito un corredo funerario e tre sarcofagi in sienite, due dei quali riconducibili al leggendario sovrano, descritto come un mago dai poteri smisurati, mentre il terzo è della madre Asetnofret",
-  "published": "2026-12-22T00:00:00+00:00",
-  "first_seen": "2026-12-22T19:24:22.045244+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Lasciate-ogni-speranza-voi-che-entrate-sulla-soglia-ce-il-Codice-Landiano": {
   "title": "Lasciate ogni speranza, voi che entrate… sulla soglia c’è il Codice Landiano",
   "desc": "A XNL Piacenza il manoscritto del 1336 apre un viaggio tra Inferno, Purgatorio e Paradiso con oltre quaranta opere dal Medioevo al contemporaneo",
@@ -478,5 +472,11 @@
   "desc": "A Bipielle Arte fino al 19 gennaio una selezione di dipinti dell’artista e fisico che dipingeva paesaggi di sogno",
   "published": "2026-12-23T00:00:00+00:00",
   "first_seen": "2026-12-25T10:42:59.446106+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Diamanti-arte-abiti-lusso-e-cultura-pop-Come-le-case-dasta-si-contendono-il-collezionista": {
+  "title": "Diamanti, arte, abiti, lusso e cultura pop. Come le case d’asta si contendono il collezionista",
+  "desc": "I risultati del 2026 confermano il peso economico dell’arte e la capacità del lusso di attrarre nuovi clienti. Mostre, contenuti, servizi finanziari e oggetti legati alla memoria collettiva ampliano il lavoro dei grandi gruppi. La crescita del loro pubblico riapre la questione di quanta domanda raggiunga le opere, attraverso quali percorsi e con quali benefici per il sistema.",
+  "published": "2026-12-26T00:00:00+00:00",
+  "first_seen": "2026-12-26T01:16:08.940010+00:00"
  }
 }
