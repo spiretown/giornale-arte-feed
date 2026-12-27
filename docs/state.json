@@ -1,22 +1,4 @@
 {
- "https://www.ilgiornaledellarte.com/Articolo/I-LOVE-ABRUZZO-addirittura-unisola": {
-  "title": "I LOVE ABRUZZO 2026, addirittura un’isola!",
-  "desc": "La mostra è uno degli ultimi appuntamenti di L’Aquila Capitale della Cultura 2026 e si dipanerà negli spazi di Palazzo Ex ONMI fino al 14 febbraio 2027",
-  "published": "2026-12-22T00:00:00+00:00",
-  "first_seen": "2026-12-22T10:24:05.794379+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Per-la-Scala-dei-Giganti-di-Palazzo-Ducale-a-Venezia-un-cantiere-propedeutico-al-restauro": {
-  "title": "Per la Scala dei Giganti di Palazzo Ducale a Venezia un cantiere propedeutico al restauro",
-  "desc": "Sei mesi di sperimentazione sulla statua di Marte di Jacopo Sansovino per mettere a punto nuove strategie di conservazione sostenibili, compatibili con i materiali originali e capaci di durare nel tempo. I risultati saranno presentati in un convegno nella primavera del 2027",
-  "published": "2026-12-22T00:00:00+00:00",
-  "first_seen": "2026-12-22T10:24:04.794379+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Ecco-la-bellezza-sfregiata-di-Villa-Albani-Torlonia-tra-scritte-svastiche-e-marmi-spezzati": {
-  "title": "Ecco la bellezza sfregiata di Villa Albani Torlonia, tra scritte, svastiche e marmi spezzati",
-  "desc": "Sono 24 le sculture danneggiate negli spazi esterni della Villa. La Fondazione Torlonia ha già ottenuto l’autorizzazione a procedere con un primo lotto di interventi di restauro, riguardanti le opere interessate dagli imbrattamenti con pennarello",
-  "published": "2026-12-22T00:00:00+00:00",
-  "first_seen": "2026-12-22T10:24:03.794379+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Lasciate-ogni-speranza-voi-che-entrate-sulla-soglia-ce-il-Codice-Landiano": {
   "title": "Lasciate ogni speranza, voi che entrate… sulla soglia c’è il Codice Landiano",
   "desc": "A XNL Piacenza il manoscritto del 1336 apre un viaggio tra Inferno, Purgatorio e Paradiso con oltre quaranta opere dal Medioevo al contemporaneo",
@@ -478,5 +460,23 @@
   "desc": "Oltre 112 milioni di dollari per dieci oggetti che attraversano 67 milioni di anni di storia. Dallo scheletro di un Tyrannosaurus rex alla Fender di David Gilmour, dal dattiloscritto di Jack Kerouac al primo assegno della Apple, le aggiudicazioni più sorprendenti dell’anno raccontano l’espansione del mercato dei collectibles e il crescente valore economico della memoria collettiva.",
   "published": "2026-12-27T00:00:00+00:00",
   "first_seen": "2026-12-27T05:55:15.048197+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/A-maggio-per-quattro-giorni-Brescia-fara-scoprire-un-mondo-di-tappeti": {
+  "title": "A maggio per quattro giorni Brescia farà scoprire un mondo di tappeti",
+  "desc": "L’Icoc-International Conference on Oriental Carpets torna in Italia dopo 28 anni: XVI edizione al Mita-Museo Internazionale del Tappeto Antico e in città",
+  "published": "2026-12-27T00:00:00+00:00",
+  "first_seen": "2026-12-27T13:29:51.597138+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Dal-corsetto-al-pretaporter-il-Palais-Galliera-di-Parigi-racconta-come-cambia-il-corpo-nella-moda": {
+  "title": "Dal corsetto al prêt-à-porter, il Palais Galliera di Parigi racconta come cambia il corpo nella moda",
+  "desc": "Oltre 300 oggetti ripercorrono cinque secoli di storia del vestire, dalla sartoria artigianale alla produzione in serie: «En volume!» indaga il rapporto tra tecniche sartoriali, ideali estetici e modelli di inclusività",
+  "published": "2026-12-27T00:00:00+00:00",
+  "first_seen": "2026-12-27T13:29:50.597138+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Capri-nel-lanno-che-verra-con-Luca-Di-Franco-direttore-dei-Musei-e-Parchi-archeologici-": {
+  "title": "Capri nel 2027: l’anno che verrà con Luca Di Franco, direttore dei Musei e Parchi archeologici",
+  "desc": "Dopo la creazione del nuovo Istituto autonomo, l’isola nota in tutto il mondo punta su cultura e archeologia, con un programma triennale di mostre e l’apertura di Villa Gradola per i duemila anni dall’arrivo di Tiberio",
+  "published": "2026-12-27T00:00:00+00:00",
+  "first_seen": "2026-12-27T13:29:49.597138+00:00"
  }
 }
