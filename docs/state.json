@@ -23,24 +23,6 @@
   "published": "2026-12-23T00:00:00+00:00",
   "first_seen": "2026-12-23T10:18:22.424924+00:00"
  },
- "https://www.ilgiornaledellarte.com/Articolo/Jose-Ortega-il-pittore-antifranchista-che-scelse-il-Cilento": {
-  "title": "José Ortega, il pittore antifranchista che scelse il Cilento",
-  "desc": "L’omonimo Museo in provincia di Salerno presenta un progetto che unirà Bosco, San Giovanni a Piro e Scario attraverso l’arte pubblica e le testimonianze degli abitanti",
-  "published": "2026-12-23T00:00:00+00:00",
-  "first_seen": "2026-12-23T10:18:21.424924+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Archeologia-Le-scoperte-non-finiscono-mai": {
-  "title": "Archeologia. Le scoperte non finiscono mai",
-  "desc": "Un viaggio nel tempo e nello spazio che parte dalla nostra penisola con gli Etruschi e i Romani e arriva oltreoceano facendo tappa in Cina, Egitto e Albania: piccola selezione di quanto è venuto alla luce nel corso dell’anno",
-  "published": "2026-12-23T00:00:00+00:00",
-  "first_seen": "2026-12-23T10:18:20.424924+00:00"
- },
- "https://www.ilgiornaledellarte.com/Articolo/Case-study-Fondazione-Cassa-di-Risparmio-di-Tortona": {
-  "title": "Case study | Fondazione Cassa di Risparmio di Tortona",
-  "desc": "La Pinacoteca «il Divisionismo» e i progetti sostenuti nel 2026: dalla valorizzazione delle collezioni alle iniziative per la tutela e la ricerca sul patrimonio artistico e storico del territorio",
-  "published": "2026-12-23T00:00:00+00:00",
-  "first_seen": "2026-12-23T10:18:19.424924+00:00"
- },
  "https://www.ilgiornaledellarte.com/Articolo/Giuseppe-Di-Liberto-e-la-quotidiana-abitudine-alla-fine-del-mondo": {
   "title": "Giuseppe Di Liberto e la quotidiana abitudine alla fine del mondo",
   "desc": "Dopo la personale a Ca’ Pesaro, l’artista palermitano prosegue alla Galleria Poggiali di Milano la sua indagine sull’immaginario apocalittico. Tra iconografie ancestrali, mitologie digitali e architetture della sopravvivenza, «Nova Ricorrente» interroga la progressiva assuefazione alle immagini della catastrofe e le conseguenze materiali dell’attesa della fine.",
@@ -478,5 +460,23 @@
   "desc": "A gettare nuova luce su questo universo finora poco conosciuto è il rinvenimento dei resti di un possibile edificio nasride nella Dehesa del Generalife, sulle pendici del Cerro del Sol",
   "published": "2026-12-28T00:00:00+00:00",
   "first_seen": "2026-12-28T22:36:04.927992+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/I-protagonisti-dellarte-che-ci-hanno-lasciato-nel-": {
+  "title": "I protagonisti dell’arte che ci hanno lasciato nel 2026",
+  "desc": "Da David Hockney a Yayoi Kusama, da Georg Baselitz a Julio Le Parc, da Marian Goodman a Bruno Bischofberger. Diciassette personalità che, attraverso la produzione artistica, la fotografia, la critica, il collezionismo e il mercato, hanno contribuito a scrivere la storia dell’arte degli ultimi settant’anni. Le ricordiamo in ordine cronologico di scomparsa.",
+  "published": "2026-12-29T00:00:00+00:00",
+  "first_seen": "2026-12-29T07:18:27.813985+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Art-Dubai-cambia-il-patto-con-le-gallerie-un-modello-per-le-fiere-di-domani": {
+  "title": "Art Dubai cambia il patto con le gallerie: un modello per le fiere di domani",
+  "desc": "Art Dubai rende permanente il modello che lega parte del prezzo dello stand alle vendite. Una scelta che può cambiare il rapporto fra organizzatori ed espositori: costi, selezione, programmi per i collezionisti e responsabilità nella costruzione del mercato.",
+  "published": "2026-12-29T00:00:00+00:00",
+  "first_seen": "2026-12-29T07:18:26.813985+00:00"
+ },
+ "https://www.ilgiornaledellarte.com/Articolo/Cuba-lisola-e-la-distanza-Dieci-artisti-cubani-contemporanei-da-conoscere": {
+  "title": "Cuba, l’isola e la distanza. Dieci artisti cubani contemporanei da conoscere",
+  "desc": "Da Tania Bruguera a María Magdalena Campos-Pons, da Ana Mendieta a Jorge Pardo: dieci protagonisti dell’arte cubana fra l’isola e la diaspora. Performance, fotografia, scultura e installazione attraversano la memoria familiare, le eredità coloniali, il diritto di parola e l’esperienza della migrazione. Un percorso attraverso opere che hanno portato queste questioni nel dibattito artistico internazionale.",
+  "published": "2026-12-29T00:00:00+00:00",
+  "first_seen": "2026-12-29T07:18:25.813985+00:00"
  }
 }
